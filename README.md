@@ -9,5 +9,6 @@
 <p align="center">profic/ship⠀⠀dni also
 <p align="center">not really a dni,⠀but lulaw
 <p align="center">makes me uncomfortable.
+<p align="center">one piece fandom int !! 💛
 </p></p>
 <img width="4200" height="1800" alt="ARTIST⠀GOKUJOUNOMAGURO" src="https://github.com/user-attachments/assets/c7e99866-19f2-405e-9fdc-21c16fe708a6" />
